@@ -14,7 +14,7 @@ Repositório de exercícios, projetos e conceitos desenvolvidos durante a gradua
 
 ---
 
-## 📂 Arquivo de Semestres
+##  Arquivo de Semestres
 
 
 
